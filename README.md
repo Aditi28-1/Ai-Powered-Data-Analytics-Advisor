@@ -28,8 +28,6 @@ npm install
 npm run dev
 ```
 
-## Live Demo
-[Add your published app link]
 
-## Author
-Sachin — [github.com/SachinNegi18](https://github.com/SachinNegi18)
+
+
