@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Data Analytics Advisor",
+  "description": "Upload CSV or Excel datasets for automated statistical profiling, data quality auditing, and Gemini-powered machine learning algorithm recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
